@@ -10,8 +10,8 @@ module random_2d_position (
   reg [7:0] state;
   wire feedback = state[7] ^ state[5] ^ state[4] ^ state[3];
 
-  assign x = state[7:4];
-  assign y = state[3:0];
+  assign x = {state[7], state[5], state[3], state[1]};
+  assign y = {state[6], state[4], state[2], state[0]};
 
   always @(posedge clk or posedge reset) begin
     if(reset) begin
