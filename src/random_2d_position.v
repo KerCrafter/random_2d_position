@@ -3,8 +3,8 @@
 module random_2d_position (
   input wire clk,
   input wire reset,
-  output reg [3:0] x,
-  output reg [3:0] y
+  output wire [3:0] x,
+  output wire [3:0] y
 );
   
   reg [7:0] state;
